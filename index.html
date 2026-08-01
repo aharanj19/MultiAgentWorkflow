@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Most Influential Video Games</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Most Influential Video Games</h1>
+      <p>Three-agent workflow: research, draft, and review using the provided chat completion API.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Agent 01: Research</h2>
+      <p>Find the best, most influential games in a concise format (max 5 results, max 3 pages).</p>
+      <button id="btn-research">Start Research</button>
+      <div id="research-status" class="status"></div>
+      <pre id="research-result" class="output"></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Agent 02: Draft</h2>
+      <p>Select one or more games from the research results, then request a draft you can edit.</p>
+      <textarea id="selected-games" placeholder="Paste game titles or selections here"></textarea>
+      <button id="btn-draft">Generate Draft</button>
+      <div id="draft-status" class="status"></div>
+      <textarea id="draft-result" class="output editable" placeholder="Editable draft will appear here"></textarea>
+    </section>
+
+    <section class="panel">
+      <h2>Agent 03: Review</h2>
+      <p>Submit the edited draft for review and corrections. Agent 03 will explain reasoning and fixes.</p>
+      <button id="btn-review">Review Draft</button>
+      <div id="review-status" class="status"></div>
+      <pre id="review-result" class="output"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
